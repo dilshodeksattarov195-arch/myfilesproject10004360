@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filterserify",
+        "uuid": 36331880,
+        "checksum": "9hoyvt"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
